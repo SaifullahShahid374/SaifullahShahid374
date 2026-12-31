@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Saifullah Shahid 👋
 
-<!--
-**SaifullahShahid374/SaifullahShahid374** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BS Computer Science Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science student at COMSATS University Islamabad, Abbottabad Campus, Pakistan.
+
+## 👨‍💻 About Me
+
+- 🎓 Studying BS Computer Science.
+- 💻 Interested in Software Development.
+- 🔐 Exploring Cybersecurity and Information Security.
+- 🤖 Interested in Artificial Intelligence.
+- 🌱 Currently learning Python, Git and GitHub.
+- 🚀 Building practical software projects.
+
+## 🛠️ Technologies & Skills
+
+- Python
+- C#
+- SQL
+- HTML & CSS
+- Object-Oriented Programming
+- Database Management Systems
+
+## 🎯 Current Goals
+
+- Improve my programming skills.
+- Build useful real-world applications.
+- Learn open-source development.
+- Contribute to open-source projects.
+- Collaborate with other developers.
+
+## 📫 Connect With Me
+
+- GitHub: [SaifullahShahid374](https://github.com/SaifullahShahid374)
+
+---
+
+⭐ Thanks for visiting my profile!
